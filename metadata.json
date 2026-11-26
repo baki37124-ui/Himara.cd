@@ -1,0 +1,6 @@
+{
+  "name": "HIMARA — Marketplace Internationale & WordPress",
+  "description": "Plateforme congolaise et internationale de commerce électronique, d'édition, d'arts et de publication (WordPress / WooCommerce & Catalogue HIMARA). Fondée par Fabrice Mwepu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
